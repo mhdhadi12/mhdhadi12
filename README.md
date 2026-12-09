@@ -2,17 +2,39 @@
 
 Perkenalkan nama saya **Muhammad Hadi**.<br>
 
-I am a undergraduate student at Universitas Muhammadiyah Riau, specializing in web development. Proficient in JavaScript, CSS, HTML, PHP, and MySQL, with hands-on experience in utilizing Laravel, Tailwind, and CSS. I also have a keen interest and practical experience in UI/UX and graphic design, actively involved in managing the social media for Generasi Baru Indonesia at Universitas Muhammadiyah Riau. Open to collaboration and new opportunities in the fields of web development and graphic design. <br>
+I am an Information Systems graduate from Universitas Muhammadiyah Riau with a strong interest in technology and digital innovation. My areas of expertise include Web Development, Data Science, Machine Learning, Data Analysis, UI/UX Design, and Graphic Design.
 
-### Tech Stack
-  <a href="#"><img align="left" alt="JavaScript" title="JavaScript" width="21px" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" /></a>
-<a href="https://www.typescriptlang.org/"><img align="left" alt="TypeScript" title="TypeScript" width="21px" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" /></a>
-<a href="https://nodejs.org/"><img align="left" alt="NodeJS" title="NodeJS" width="21px" src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" /></a>
-<a href="https://reactjs.org/"><img align="left" alt="React" title="React" width="21px" src="https://cdn.worldvectorlogo.com/logos/react-2.svg" /></a>
-<a href="https://hapi.dev/"><img align="left" alt="Hapi" title="Hapi (NodeJS HTTP Framework)" width="21px" src="https://avatars.githubusercontent.com/u/3774533?s=200&v=4" /></a>
-<a href="https://nextjs.org/"><img align="left" alt="Next" title="Next (React SSR Framework)" width="21px" src="https://iconape.com/wp-content/files/gm/82643/svg/next-js.svg" /></a>
-<br>
-<br>
+I have technical skills in JavaScript, HTML, CSS, PHP, and MySQL, along with practical experience using Laravel and Tailwind CSS. I also have experience in data processing, predictive modeling, and time series forecasting using Python and deep learning techniques, including GRU and Particle Swarm Optimization (PSO).
+
+Beyond technical development, I have organizational experience in social media management through my involvement with Generasi Baru Indonesia (GenBI) at Universitas Muhammadiyah Riau.
+
+I am a detail-oriented, adaptable, and collaborative individual who is passionate about continuous learning, developing innovative solutions, and creating meaningful digital experiences. I am open to professional opportunities and collaborations in technology, software development, and data-driven fields. <br>
+
+### 🛠️ Tech Stack & Tools
+
+Programming Languages
+
+<p>   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> </p>
+
+Frameworks & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 
   
